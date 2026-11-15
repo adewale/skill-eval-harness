@@ -558,6 +558,7 @@ skill-eval-harness/
 ├── CHANGELOG.md
 ├── CONTRIBUTING.md
 ├── LESSONS_LEARNED.md
+├── RELEASING.md               # how to cut a release (tag-only or PyPI)
 ├── TODO.md
 ├── pyproject.toml
 ├── skill_benchmark.py          # the CLI, grading, reporting, and runner adapters

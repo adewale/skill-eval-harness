@@ -222,6 +222,8 @@ The README's real-model example (H) is the clearest, most instructive result fro
 
 ### H. Release mechanics (no PyPI)
 
+Follow [`RELEASING.md`](RELEASING.md) as a **tag-only release** (steps 1–9 and 10a). The points below are the 0.7.0-specific parts of it.
+
 **Never publish to PyPI.** `.github/workflows/publish.yml` publishes to PyPI whenever a GitHub Release is *published* (`on: release: types: [published]`) or the workflow is dispatched by hand. So:
 - Don't create or publish a GitHub Release, even a draft you might later publish.
 - Don't dispatch that workflow.
